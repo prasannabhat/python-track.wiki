@@ -8,6 +8,7 @@ The values given by the command line will have the higher priority if same argum
 The file usage.txt has the details of command line arguments.  
 File config.xml is a sample file which also contains the values for the arguments. 
 The argument date-column should always be returned as list even though a single entry is configured. 
+Array argument can not be given as command line argument. (lets restrict that way for now)  
 Ex :  
 python track.py sync --user python --xml config.xml  
 If the mandatory parameters are not present the function should throw an exception.
