@@ -34,3 +34,6 @@ This also prints a nice help message. It stops in case a mandatory argument is n
 * Find an appropriate XML parsing library to read in the XML file.
 
 Remember : The main scope of the task is to combine with arguments from command line and XML file (if given) and return a dictionary object.
+
+## Clarifications
+Eneter any doubts, clarifications , questions here
