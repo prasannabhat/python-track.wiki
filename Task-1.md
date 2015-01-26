@@ -13,7 +13,8 @@ Ex :
 python track.py sync --user python --xml config.xml  
 If the mandatory parameters are not present the function should throw an exception.
 
-## Project Structure
+## Project Structure  
+Use branch task_1.
 * track.py is the main script file , which will call other library functions. This is part of the bigger project.
 * library is python package which contains several modules, one of which is argparser.py , to parse the command line arguments.
 * The argparser module has a single interface function parse_args() which by default reads sys.argv to parse.
