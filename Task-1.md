@@ -3,7 +3,7 @@
 ## Problem
 Write a module to parse command line arguments and return a Dictionary object with key value corresponding to arguments.  
 It should also be possible to supply an xml file which can also supply values to the arguments.
-The values given by the command line will have the higher priority if same argument is present both in command line & xml file.  
+The values given by the command line will have the higher priority if same argument is present both in command line & xml file. Having this option of supplying the arguments through XML file makes it flexible.  
 
 The file usage.txt has the details of command line arguments.  
 File config.xml is a sample file which also contains the values for the arguments. 
