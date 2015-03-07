@@ -1,5 +1,10 @@
 # The scope of the task is as follows
 
+##Background
+Almost all the programs / scripts receive some command line arguments. If the number of arguments are small, then this method is very convenient. But if the options are large , it might be cumbersome to supply all the arguments through command line.  
+It becomes easier for the user if there is a flexibility that some of the arguments can come from a file (ex : XML file) and some can be supplied through command line.  
+This script should combine them appropriately and prepare the final arguments.
+
 ## Problem
 Write a module to parse command line arguments and return a Dictionary object with key value corresponding to arguments.  
 It should also be possible to supply an xml file which can also supply values to the arguments.
